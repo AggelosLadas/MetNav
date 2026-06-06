@@ -1,0 +1,1 @@
+{"document_id":6,"status":"extracted","summary":"PharmCAT + simplified PGx caller produced 3 gene findings across 10 target genes (6 of 14 target rsIDs observed in the VCF).","pharmcat_used":true,"findings_added":3,"observations_removed":3,"rsids_observed":6,"rsids_total":14,"pharmcat_mode":"jar"}

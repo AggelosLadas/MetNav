@@ -1,0 +1,544 @@
+2026-05-28 01:00:16,623 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,624 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,625 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,626 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,626 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,626 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,627 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,627 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,627 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,627 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,627 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,628 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,628 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,629 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,631 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:00:16,639 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,640 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,640 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,640 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,640 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,640 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,641 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,641 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,642 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:00:16,643 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:00:17,556 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_kfkrn5ry\fd847c25f3cb4340b242b9ed3b896dc1_pharmcat.example.phenotype.json
+2026-05-28 01:01:05,752 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,755 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,756 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,758 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,758 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,758 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,758 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,759 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,764 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:01:05,777 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,777 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,778 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,778 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,778 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,778 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,779 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,779 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,779 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,779 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:01:05,780 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:01:06,690 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to D:\MetNav\backend\_smoke\pharmcat_out\pharmcat.example.phenotype.json
+2026-05-28 01:02:23,176 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,177 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,178 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,179 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,181 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:23,186 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:02:23,655 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_t_04xg29\27d21d7d74454f7dac50461d34a99052_pharmcat.example.phenotype.json
+2026-05-28 01:02:55,778 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,779 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,780 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,781 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,782 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,784 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,789 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,790 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:02:55,791 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:02:55,856 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 3:12351626
+2026-05-28 01:02:55,857 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:39046794
+2026-05-28 01:02:55,857 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160148581
+2026-05-28 01:02:55,858 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160158324
+2026-05-28 01:02:55,859 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,859 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,860 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,860 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,861 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,861 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:112998590
+2026-05-28 01:02:55,862 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17387083
+2026-05-28 01:02:55,863 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17392104
+2026-05-28 01:02:55,863 WARN o.p.p.h.VcfReader [VcfReader.java:251] Duplicate entry: first valid position wins
+2026-05-28 01:02:55,864 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 17:19565393
+2026-05-28 01:02:56,366 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_a4ea3bax\dec9cb8f75794613b0d366bf9943f4ae_combined.phenotype.json
+2026-05-28 01:05:16,013 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:05:16,019 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 3:12351626
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:39046794
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160148581
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160158324
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94761900
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94780653
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94781859
+2026-05-28 01:05:16,022 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94942290
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94981296
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:112998590
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17387083
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17392104
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 12:21176804
+2026-05-28 01:05:16,023 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 17:19565393
+2026-05-28 01:05:16,203 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to _smoke\pharmcat_out_synth\demo.phenotype.json
+2026-05-28 01:05:32,579 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:05:32,586 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:05:32,588 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 3:12351626
+2026-05-28 01:05:32,588 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:39046794
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160148581
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 6:160158324
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94761900
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94780653
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94781859
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94942290
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:94981296
+2026-05-28 01:05:32,589 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 10:112998590
+2026-05-28 01:05:32,590 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17387083
+2026-05-28 01:05:32,590 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 11:17392104
+2026-05-28 01:05:32,590 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 12:21176804
+2026-05-28 01:05:32,590 WARN o.p.p.h.VcfReader [VcfReader.java:285] Ignoring 17:19565393
+2026-05-28 01:05:32,780 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to _smoke\pharmcat_out_synth\demo.phenotype.json
+2026-05-28 01:08:29,956 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,959 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,961 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:08:29,964 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,965 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:08:29,966 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:08:30,463 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_3d0b_ow3\preprocessed.phenotype.json
+2026-05-28 01:09:30,947 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,949 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,949 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,950 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,951 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,951 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,951 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,952 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:09:30,956 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,957 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:09:30,958 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:09:31,434 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to _smoke\pharmcat_check\preprocessed.phenotype.json
+2026-05-28 01:11:34,244 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,246 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,246 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,246 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,246 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,247 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,249 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,253 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,254 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:34,255 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:11:34,632 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to _smoke\baseline_check\pharmcat_positions_3.2.0.phenotype.json
+2026-05-28 01:11:51,358 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,359 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,360 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,361 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,363 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:11:51,368 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,368 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,368 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,369 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,370 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,370 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:11:51,370 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:11:51,741 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to _smoke\iso_check\positions_with_17.phenotype.json
+2026-05-28 01:12:19,311 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,312 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,312 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,313 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,314 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,314 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,314 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,314 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,314 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,315 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,320 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 01:12:19,321 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 01:12:19,706 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_pt2x_zxd\preprocessed.phenotype.json
+2026-05-28 14:33:50,120 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,122 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,122 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,122 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,122 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,123 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,124 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,124 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,124 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,125 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:33:50,131 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,132 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:33:50,133 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:33:50,507 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_m26tgowc\preprocessed.phenotype.json
+2026-05-28 14:37:17,274 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,276 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,277 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,278 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,283 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,284 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:37:17,285 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:37:17,643 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_wqjf3c_b\preprocessed.phenotype.json
+2026-05-28 14:39:02,681 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,683 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,683 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,683 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,683 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,684 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,685 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,687 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 14:39:02,693 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 14:39:03,055 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_vxgadgup\preprocessed.phenotype.json
+2026-05-28 15:47:31,181 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,183 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,183 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,184 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,185 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,186 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:47:31,191 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,191 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,191 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,191 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,192 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,193 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,193 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:47:31,193 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:47:31,677 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_9gxet6aw\preprocessed.phenotype.json
+2026-05-28 15:48:50,689 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,691 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,691 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,692 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,693 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,694 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:48:50,698 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,699 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:48:50,700 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:48:51,234 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat__qnmgqv0\preprocessed.phenotype.json
+2026-05-28 15:49:12,193 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,195 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,195 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,196 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,197 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,197 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,197 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,197 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,199 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:49:12,203 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,203 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,204 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,205 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,205 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,205 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:49:12,205 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:49:12,741 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_op9ft0nk\preprocessed.phenotype.json
+2026-05-28 15:59:41,757 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,759 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,759 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,760 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,761 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,761 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,761 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,761 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,761 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,762 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,767 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,768 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,769 WARN o.p.p.v.m.ContigMetadata [ContigMetadata.java:98] Required metadata property "length" is missing
+2026-05-28 15:59:41,769 WARN o.p.p.v.VcfParser [VcfParser.java:109] There are 1 samples in the header but 0 in the metadata
+2026-05-28 15:59:42,239 INFO o.p.p.p.Phenotyper [Phenotyper.java:173] Writing Phenotyper JSON to C:\Users\user\AppData\Local\Temp\metnav_pharmcat_36fek_ex\preprocessed.phenotype.json

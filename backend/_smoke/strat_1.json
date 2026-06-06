@@ -1,0 +1,1 @@
+{"archetype":"A","name":"Glycemic-Dominant","primary_driver":"HbA1c / fasting glucose / TIR","best_intervention_class":"Metformin / GLP-1 / SGLT2i + diet","clinician_message":"Prioritize glucose-lowering response.","scores":{"A":0.2689,"B":0.2689,"C":0.2689,"D":0.2689,"E":0.2689},"drivers":[]}

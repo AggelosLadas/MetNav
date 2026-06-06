@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# Data / artifacts
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/vector_store/*
+!backend/data/vector_store/.gitkeep
+backend/data/metnav.db
+backend/data/*.db-journal
+backend/data/models/*.joblib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Ignore the local Java Development Kit
+tools/
+
+# Ignore frontend dependencies
+frontend/node_modules/
+
+# Common backend dependency/build targets 
+# (Uncomment the ones matching your backend framework)
+# backend/node_modules/
+# backend/.venv/
+# backend/bin/
+# backend/obj/
+# backend/target/

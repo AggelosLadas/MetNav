@@ -1,4 +1,11 @@
 # MetNav — Metabolic Intervention Navigator
+# Metabolic Intervention Navigator / Athens LifeHack 2026 Winner 
+Contributor List:
+-Aggelos Ladas
+-Ioannis Gkinis
+-Minas Papageorgiou
+-Ilias Alamounti
+-Ioannis Sotiriadis
 
 A clinical decision-support prototype for metabolic disease. Predicts which
 intervention class (lifestyle / pharmacotherapy / combination) is most

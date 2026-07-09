@@ -4,7 +4,7 @@
 ## Team behind the project
 This project was developed by:
 
-* **Aggelos Ladas** 
+* **Aggelos Ladas** - [Portfolio](https://aggelosladas.com)
 * **Minas Papageorgiou**
 * **Ioannis Gkinis**
 * **Ilias Alamounti**
